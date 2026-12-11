@@ -4,7 +4,7 @@
 
 I'm a software engineer. I've spent 4+ years on React, Next.js and NestJS, and lately I'm spending more time on the backend: queues, databases, the stuff users never see. Right now I'm learning Java and Spring Boot.
 
-Before this I worked at Colendi (fintech), CovenLabs (built a notification service with NestJS and Kafka) and a startup in Toronto (React Native).
+Before this I worked at Colendi (fintech), CovenLabs (Next & Nest) and a startup in Toronto (React Native).
 
 ## What I'm building
 
