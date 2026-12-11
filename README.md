@@ -12,7 +12,7 @@ I run a small studio called [inSanity](https://insanitystudio.com). Weird ideas,
 
 - **[OPREZO](https://oprezo.co)** · bookings and payments for small businesses that still use a paper notebook. Web, App Store and Google Play.
   `Next.js · NestJS · Prisma · PostgreSQL · Capacitor`
-- **[Okuma Takip](https://okuma.insanitystudio.com)** · a reading tracker for teachers and their classes. App Store.
+- **[Okuma Takip](https://okuma.insanitystudio.com)** · a reading tracker for teachers and their classes. Web, App Store and Google Play.
 - **[Chromellow](https://insanitystudio.com/chromellow/)** · paint-by-number with museum art and lo-fi music. Web and App Store.
 
 I build all of them myself, from design to deployment.
