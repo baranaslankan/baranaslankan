@@ -2,57 +2,37 @@
 
 <h1 align="center">Hey, I'm Baran 👋</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=Frontend+developer;Building+OPREZO+%F0%9F%9A%80;React+%C2%B7+Next.js+%C2%B7+TypeScript;Fueled+by+Salt+%26+Vinegar+Pringles" alt="Typing intro" />
-</p>
+I'm a software engineer. I've spent 4+ years on React, Next.js and NestJS, and lately I'm spending more time on the backend: queues, databases, the stuff users never see. Right now I'm learning Java and Spring Boot.
 
-I build web apps with **React, Next.js and TypeScript**, mostly on the frontend, sometimes wandering into the backend when nobody's watching.
+Before this I worked at Colendi (fintech), CovenLabs (built a notification service with NestJS and Kafka) and a startup in Toronto (React Native).
 
-I like interfaces that feel obvious, pages that load before you blink, and code my future self won't curse me for.
+## What I'm building
 
-## 🚀 What I'm building
+I run a small studio called [inSanity](https://insanitystudio.com). Weird ideas, real products. So far:
 
-### [OPREZO](https://oprezo.co)
-*Defterden kurtulun. İşletmenizi tek ekrandan yönetin.*
+- **[OPREZO](https://oprezo.co)** · bookings and payments for small businesses that still use a paper notebook. Web, App Store and Google Play.
+  `Next.js · NestJS · Prisma · PostgreSQL · Capacitor`
+- **[Okuma Takip](https://okuma.insanitystudio.com)** · a reading tracker for teachers and their classes. App Store.
+- **[Chromellow](https://insanitystudio.com/chromellow/)** · paint-by-number with museum art and lo-fi music. Web and App Store.
 
-A business management platform for anyone who rents things by the hour or the day: football fields, boat tours, photo studios, salons... basically everyone still running their bookings from a paper notebook. Reservations, customers and payments, all in one panel.
+I build all of them myself, from design to deployment.
 
-- 🌐 **[oprezo.co](https://oprezo.co)**: the website
-- 📅 **[app.oprezo.co](https://app.oprezo.co)**: the business panel with calendar, bookings and payments
-- 🛠️ A separate admin panel for running the platform
-- 📱 **[iOS app](https://apps.apple.com/tr/app/oprezo/id6816398962)** live on the App Store, Android in closed testing
-- ✉️ Curious about Oprezo? [merhaba@oprezo.co](mailto:merhaba@oprezo.co)
-
-**Next.js · NestJS · Prisma · PostgreSQL · Capacitor · Turborepo**
-
-## 🧰 My toolbox
+## Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,sass,jest,nodejs,nestjs,prisma,postgres,mysql,docker,aws,githubactions,figma&perline=8" alt="My skills" />
-</p>
-
-## 🎯 Currently obsessed with
-
-- Writing tests that click buttons like a real user would
-- Making apps usable with just a keyboard (and a screen reader)
-- Putting state where it belongs, which is usually not where I first put it
-
-## 📊 Some numbers
-
-<p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=baranaslankan&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,nestjs,java,spring,prisma,postgres,redis,kafka,docker,aws,githubactions,jest&perline=8" alt="My skills" />
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/baranaslankan/baranaslankan/output/github-snake-dark.svg" alt="Snake eating my contributions" />
 </p>
 
-## 📫 Say hi
+## Off the keyboard
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/baran-aslankan-220a23196/)
+I lived in Toronto for a while, and Canada got me hooked on mountains. Banff, Tofino, long hikes, the kind of views that make you forget your phone exists. I still think about those trails more than I'd like to admit.
 
----
+Also, Salt & Vinegar Pringles. Always.
 
-**Fun Fact:** *I love Salt & Vinegar Pringles*
+## Say hi
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2196F3&height=100&section=footer" width="100%" alt="" />
+[LinkedIn](https://www.linkedin.com/in/baran-aslankan-220a23196/) · [insanitystudio.com](https://insanitystudio.com) · Antalya / Istanbul
